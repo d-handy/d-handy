@@ -27,7 +27,7 @@ Geoscientist at the University of Cologne, working at the intersection of geomor
 | [**PyLuminescence**](https://github.com/R-Lum) | Python port of the R package *Luminescence* for luminescence dating | Python | Lead developer |
 | [**SedStat**](https://github.com/d-handy/SedStat) | Grain-size statistics for laser granulometer and sieve/pipette data | Python | Author |
 | [**qgis-satellite-downloader**](https://github.com/d-handy/qgis-satellite-downloader) | QGIS plugin for downloading open remote sensing data | Python · PyQGIS | Author |
-| **Terrain embeddings** *(in progress)* | Few-shot geomorphological mapping: a terrain representation learned from DEM, SAR and multispectral datacubes, so new landform classes can be mapped from a few points | Python · PyTorch | Author |
+| **Terrain embeddings** *(in progress)* | Few-shot geomorphological mapping: a terrain representation learned from DEM, SAR and multispectral datacubes | Python · PyTorch | Author |
 
 ### 🌍 **OpenGeomorph**
 
