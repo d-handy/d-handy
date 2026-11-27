@@ -1,4 +1,8 @@
+## Hi, I'm Dennis 👋
+
 🌍 **Geoscientist** | 📊 **Computational Geomorphology** | 🗺️ **Spatial Data & ML** | 🏔️ **Andean & Hyper-Arid Systems**
+
+Geoscientist at the University of Cologne, working at the intersection of geomorphology and research software engineering. I build open tools, data infrastructures, and machine-learning methods to understand Earth's surface, with a focus on Andean and hyper-arid landscapes.
 
 ---
 
@@ -14,8 +18,37 @@
 - **FAIR Research Data Infrastructures**: Designing smart, interoperable data workflows for geoscientific research.
 
 ---
+
+### 🛠️ **Projects**
+
+| Project | Description | Stack | Role |
+|---|---|---|---|
+| [**CGDB**](https://github.com/Cologne-Geomorphological-Software-Lab/CGDB) | Research data management system for geoscience projects: field sites, samples, lab data and rasters in one FAIR-compliant database<br>[![Paper](https://img.shields.io/badge/GI-10.5194%2Fgi--15--165--2026-blue)](https://doi.org/10.5194/gi-15-165-2026) [![DOI](https://img.shields.io/badge/Zenodo-10.5281%2Fzenodo.17869730-blue)](https://doi.org/10.5281/zenodo.17869730) | Python · GeoDjango · PostGIS · DRF | Author, maintainer |
+| [**PyLuminescence**](https://github.com/R-Lum) | Python port of the R package *Luminescence* for luminescence dating | Python | Lead developer |
+| [**SedStat**](https://github.com/d-handy/SedStat) | Grain-size statistics for laser granulometer and sieve/pipette data | Python | Author |
+| [**qgis-satellite-downloader**](https://github.com/d-handy/qgis-satellite-downloader) | QGIS plugin for downloading open remote sensing data | Python · PyQGIS | Author |
+| **Terrain embeddings** *(in progress)* | Few-shot geomorphological mapping: a terrain representation learned from DEM, SAR and multispectral datacubes, so new landform classes can be mapped from a few points | Python · PyTorch | Author |
+
+### 🌍 **OpenGeomorph**
+
+I founded [**OpenGeomorph**](https://github.com/OpenGeomorph) as a home for open-source geomorphology and sedimentology software that doesn't depend on a single institute. Each package is installable, citable and reviewable on its own, so tools stay maintained after a project or contract ends. Contributions and new packages are welcome.
+
+### 🏛️ **Other Organisations**
+
+- [Cologne Geomorphological Software Lab](https://github.com/Cologne-Geomorphological-Software-Lab): maintainer
+- [R-Lum](https://github.com/R-Lum): PyLuminescence
+
+### 🧪 **Outside Research**
+
+[**lugaru**](https://github.com/d-handy/lugaru): I'm modernizing a 2005 C++ game codebase (migrating to C++20, refactoring legacy code, issue- and PR-driven workflow) to sharpen my C++ and software engineering skills.
+
+---
+
 ### 📫 **Let's Connect**
-- 🔗 [Website](https://geographie.uni-koeln.de/en/forschung/arbeitsgruppen/geomorphologie-und-geochronologie/team/handy-dennis) 
-- 📧 Email: [dhandy1@uni-koeln.de](mailto:dhandy1@uni-koeln.de) 
+- 🔗 [Website](https://geographie.uni-koeln.de/en/forschung/arbeitsgruppen/geomorphologie-und-geochronologie/team/handy-dennis)
+- 📧 Email: [dhandy1@uni-koeln.de](mailto:dhandy1@uni-koeln.de)
+- 🆔 [ORCID]([https://orcid.org/0000-0000-0000-0000](https://orcid.org/0000-0002-8057-720X)) · 🎓 [Google Scholar]([https://scholar.google.com/](https://scholar.google.com/citations?user=T6VmelUAAAAJ&hl=de)) · 📚 [ResearchGate]([https://www.researchgate.net/](https://www.researchgate.net/profile/Dennis_Handy))
 - 💬 Open to collaborations on geomorphology, spatial data science, and FAIR research infrastructures.
+- 🐛 Issues and pull requests are welcome on CGDB, SedStat and the QGIS Satellite Downloader.
+---
 
