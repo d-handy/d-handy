@@ -47,8 +47,6 @@ I founded [**OpenGeomorph**](https://github.com/OpenGeomorph) as a home for open
 ### 📫 **Let's Connect**
 - 🔗 [Website](https://geographie.uni-koeln.de/en/forschung/arbeitsgruppen/geomorphologie-und-geochronologie/team/handy-dennis)
 - 📧 Email: [dhandy1@uni-koeln.de](mailto:dhandy1@uni-koeln.de)
-- 🆔 [ORCID]([https://orcid.org/0000-0000-0000-0000](https://orcid.org/0000-0002-8057-720X)) · 🎓 [Google Scholar]([https://scholar.google.com/](https://scholar.google.com/citations?user=T6VmelUAAAAJ&hl=de)) · 📚 [ResearchGate]([https://www.researchgate.net/](https://www.researchgate.net/profile/Dennis_Handy))
+- 🆔 [ORCID](https://orcid.org/0000-0002-8057-720X) · 🎓 [Google Scholar](https://scholar.google.com/citations?user=T6VmelUAAAAJ) · 📚 [ResearchGate](https://www.researchgate.net/profile/Dennis_Handy)
 - 💬 Open to collaborations on geomorphology, spatial data science, and FAIR research infrastructures.
 - 🐛 Issues and pull requests are welcome on CGDB, SedStat and the QGIS Satellite Downloader.
----
-
