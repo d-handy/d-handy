@@ -28,6 +28,8 @@ Geoscientist at the University of Cologne, working at the intersection of geomor
 | [**SedStat**](https://github.com/d-handy/SedStat) | Grain-size statistics for laser granulometer and sieve/pipette data | Python | Author |
 | [**qgis-satellite-downloader**](https://github.com/d-handy/qgis-satellite-downloader) | QGIS plugin for downloading open remote sensing data | Python · PyQGIS | Author |
 | **Terrain embeddings** *(in progress)* | Few-shot geomorphological mapping: a terrain representation learned from DEM, SAR and multispectral datacubes | Python · PyTorch | Author |
+| [**ogm-cube**](https://github.com/OpenGeomorph/ogm-cube) | Python library providing tools to build, write, read and validate geospatial datacubes. | Python| Author |
+
 
 ### 🌍 **OpenGeomorph**
 
