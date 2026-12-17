@@ -29,7 +29,7 @@ Geoscientist at the University of Cologne, working at the intersection of geomor
 | [**qgis-satellite-downloader**](https://github.com/d-handy/qgis-satellite-downloader) | QGIS plugin for downloading open remote sensing data | Python · PyQGIS | Author |
 | **Terrain embeddings** *(in progress)* | Few-shot geomorphological mapping: a terrain representation learned from DEM, SAR and multispectral datacubes | Python · PyTorch | Author |
 | [**ogm-cube**](https://github.com/OpenGeomorph/ogm-cube) | Python library providing tools to build, write, read and validate geospatial datacubes. | Python| Author |
-
+| [**ogm-fetch**](https://github.com/OpenGeomorph/ogm-fetch) | Find, select, and load for a specific grid (ogm-cube) and time remote sensing data. | Python| Author |
 
 ### 🌍 **OpenGeomorph**
 
