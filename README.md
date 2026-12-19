@@ -40,7 +40,7 @@ Geoscientist at the University of Cologne, working at the intersection of geomor
 |---|---|---|---|
 | [**CGDB**](https://github.com/Cologne-Geomorphological-Software-Lab/CGDB) | Research data management system for geoscience projects: field sites, samples, lab data and rasters in one FAIR-compliant database<br>[![Paper](https://img.shields.io/badge/GI-10.5194%2Fgi--15--165--2026-blue)](https://doi.org/10.5194/gi-15-165-2026) [![DOI](https://img.shields.io/badge/Zenodo-10.5281%2Fzenodo.17869730-blue)](https://doi.org/10.5281/zenodo.17869730) | Python · GeoDjango · PostGIS · DRF | Author, maintainer |
 | [**PyLuminescence**](https://github.com/R-Lum) | Python port of the R package *Luminescence* for luminescence dating | Python | Lead developer |
-| [**SedStat**](https://github.com/d-handy/SedStat) | Grain-size statistics for laser granulometer and sieve/pipette data | Python | Author |
+| [**SedStat**](https://github.com/d-handy/SedStat) | Grain-size statistics for laser granulometer and sieve/pipette data | Rust, Python | Author |
 | [**qgis-satellite-downloader**](https://github.com/d-handy/qgis-satellite-downloader) | QGIS plugin for downloading open remote sensing data | Python · PyQGIS | Author |
 | **Terrain embeddings** *(in progress)* | Few-shot geomorphological mapping: a terrain representation learned from DEM, SAR and multispectral datacubes | Python · PyTorch | Author |
 | [**ogm-cube**](https://github.com/OpenGeomorph/ogm-cube) | Python library providing tools to build, write, read and validate geospatial datacubes. | Python| Author |
