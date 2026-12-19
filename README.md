@@ -4,6 +4,19 @@
 
 Geoscientist at the University of Cologne, working at the intersection of geomorphology and research software engineering. I build open tools, data infrastructures, and machine-learning methods to understand Earth's surface, with a focus on Andean and hyper-arid landscapes.
 
+---
+
+### 🔬 **Research Focus**
+
+#### **Geoscientific Themes**
+- **Hyper-Arid Earth Surfaces**: Processes of dust-desert landscape formation, degradation, and regeneration
+- **Andean & Altiplano Geomorphology**: Recent geomorphic processes, anthropogenic influences, climatic controls, and geohazard assessment
+
+#### **Data & Methodology**
+- **Numerical & Computational Geomorphology**: Machine learning for terrain analysis, mapping, and process modeling.
+- **Spatial Statistics**: Geostatistical applications, pattern detection, and classification in Earth sciences.
+- **FAIR Research Data Infrastructures**: Designing smart, interoperable data workflows for geoscientific research.
+
 ### 📊 **GitHub Activity**
 
 <p align="center">
@@ -18,19 +31,6 @@ Geoscientist at the University of Cologne, working at the intersection of geomor
     <img height="180" src="https://github-stats-extended.vercel.app/api/top-langs/?username=d-handy&amp;layout=compact&amp;theme=light_github&amp;langs_count=8&amp;hide_border=true" alt="Dennis' most-used programming languages">
   </picture>
 </p>
-
----
-
-### 🔬 **Research Focus**
-
-#### **Geoscientific Themes**
-- **Hyper-Arid Earth Surfaces**: Processes of dust-desert landscape formation, degradation, and regeneration
-- **Andean & Altiplano Geomorphology**: Recent geomorphic processes, anthropogenic influences, climatic controls, and geohazard assessment
-
-#### **Data & Methodology**
-- **Numerical & Computational Geomorphology**: Machine learning for terrain analysis, mapping, and process modeling.
-- **Spatial Statistics**: Geostatistical applications, pattern detection, and classification in Earth sciences.
-- **FAIR Research Data Infrastructures**: Designing smart, interoperable data workflows for geoscientific research.
 
 ---
 
