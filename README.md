@@ -4,6 +4,27 @@
 
 Geoscientist at the University of Cologne, working at the intersection of geomorphology and research software engineering. I build open tools, data infrastructures, and machine-learning methods to understand Earth's surface, with a focus on Andean and hyper-arid landscapes.
 
+### 📊 **GitHub Activity**
+
+<table>
+  <tr>
+    <td>
+      <a href="https://github.com/d-handy">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api?username=d-handy&amp;theme=dark_github&amp;show_icons=true&amp;include_all_commits=true&amp;rank_icon=github">
+          <img src="https://github-stats-extended.vercel.app/api?username=d-handy&amp;theme=light_github&amp;show_icons=true&amp;include_all_commits=true&amp;rank_icon=github" alt="Dennis' GitHub statistics">
+        </picture>
+      </a>
+    </td>
+    <td>
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=d-handy&amp;layout=compact&amp;theme=dark_github&amp;langs_count=8">
+        <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=d-handy&amp;layout=compact&amp;theme=light_github&amp;langs_count=8" alt="Dennis' most-used programming languages">
+      </picture>
+    </td>
+  </tr>
+</table>
+
 ---
 
 ### 🔬 **Research Focus**
