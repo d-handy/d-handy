@@ -40,7 +40,7 @@ Geoscientist at the University of Cologne, working at the intersection of geomor
 | [**qgis-satellite-downloader**](https://github.com/d-handy/qgis-satellite-downloader) | QGIS plugin for downloading open remote sensing data | Python · PyQGIS | Author |
 | **Terrain embeddings** *(in progress)* | Few-shot geomorphological mapping: a terrain representation learned from DEM, SAR and multispectral datacubes | Python · PyTorch | Author |
 | [**ogm-cube**](https://github.com/OpenGeomorph/ogm-cube) | Python library providing tools to build, write, and validate geospatial datacubes. | Python| Author |
-| [**ogm-fetch**](https://github.com/OpenGeomorph/ogm-fetch) | Python library to search, select and build geospatial datacubes. | Python| Author |
+| [**ogm-fetch**](https://github.com/OpenGeomorph/ogm-fetch) | Python library to search, select and download remote sensing data for a grid and build datacubes. | Python| Author |
 
 ### 🌍 **OpenGeomorph**
 
@@ -53,7 +53,7 @@ I founded [**OpenGeomorph**](https://github.com/OpenGeomorph) as a home for open
 
 ### 🧪 **Outside Research**
 
-[**lugaru**](https://github.com/d-handy/lugaru): I'm modernizing a 2005 C++ game codebase (migrating to C++20, refactoring legacy code, issue- and PR-driven workflow) to sharpen my C++ and software engineering skills.
+[**lugaru**](https://github.com/d-handy/lugaru): I'm modernizing a 2005 C++ gamebase (migrating to C++20, refactoring legacy code, issue- and PR-driven workflow) to sharpen my C++ and software engineering skills.
 
 ---
 
