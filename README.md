@@ -30,7 +30,7 @@ Geoscientist at the University of Cologne, working at the intersection of geomor
 | **Terrain embeddings** *(in progress)* | Few-shot geomorphological mapping: a terrain representation learned from DEM, SAR and multispectral datacubes | Python · PyTorch | Author |
 | [**ogm-cube**](https://github.com/OpenGeomorph/ogm-cube) | Python library providing tools to build, write, read and validate geospatial datacubes. | Python| Author |
 | [**ogm-fetch**](https://github.com/OpenGeomorph/ogm-fetch) | Python library to search, select and download remote sensing data for a grid and build datacubes. | Python| Author |
-| [**atacama-r-course**](https://github.com/OpenGeomorph/ogm-fetch) | A self-paced course in statistics and data analysis with R that uses rainfall extremes in the Atacama Desert and their link to El Niño as its case study. | R | Author |
+| [**atacama-r-course**](https://github.com/d-handy/atacama-r-course) | A self-paced course in statistics and data analysis with R that uses rainfall extremes in the Atacama Desert and their link to El Niño as its case study. | R | Author |
 
 ### 🌍 **OpenGeomorph**
 
