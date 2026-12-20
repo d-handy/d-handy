@@ -26,10 +26,6 @@ Geoscientist at the University of Cologne, working at the intersection of geomor
       <img height="180" src="https://github-stats-extended.vercel.app/api?username=d-handy&amp;theme=light_github&amp;show_icons=true&amp;include_all_commits=true&amp;rank_icon=github&amp;hide_border=true" alt="Dennis' GitHub statistics">
     </picture>
   </a>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=d-handy&amp;layout=compact&amp;theme=dark_github&amp;langs_count=8&amp;hide_border=true">
-    <img height="180" src="https://github-stats-extended.vercel.app/api/top-langs/?username=d-handy&amp;layout=compact&amp;theme=light_github&amp;langs_count=8&amp;hide_border=true" alt="Dennis' most-used programming languages">
-  </picture>
 </p>
 
 ---
@@ -43,8 +39,8 @@ Geoscientist at the University of Cologne, working at the intersection of geomor
 | [**SedStat**](https://github.com/d-handy/SedStat) | Grain-size statistics for laser granulometer and sieve/pipette data | Rust · Python | Author |
 | [**qgis-satellite-downloader**](https://github.com/d-handy/qgis-satellite-downloader) | QGIS plugin for downloading open remote sensing data | Python · PyQGIS | Author |
 | **Terrain embeddings** *(in progress)* | Few-shot geomorphological mapping: a terrain representation learned from DEM, SAR and multispectral datacubes | Python · PyTorch | Author |
-| [**ogm-cube**](https://github.com/OpenGeomorph/ogm-cube) | Python library providing tools to build, write, read and validate geospatial datacubes. | Python| Author |
-| [**ogm-fetch**](https://github.com/OpenGeomorph/ogm-fetch) | Python library to search, select and download remote sensing data for a grid and build datacubes from it. | Python| Author |
+| [**ogm-cube**](https://github.com/OpenGeomorph/ogm-cube) | Python library providing tools to build, write, and validate geospatial datacubes. | Python| Author |
+| [**ogm-fetch**](https://github.com/OpenGeomorph/ogm-fetch) | Python library to search, select and build geospatial datacubes. | Python| Author |
 
 ### 🌍 **OpenGeomorph**
 
