@@ -30,7 +30,14 @@ Geoscientist at the University of Cologne, working at the intersection of geomor
 | **Terrain embeddings** *(in progress)* | Few-shot geomorphological mapping: a terrain representation learned from DEM, SAR and multispectral datacubes | Python · PyTorch | Author |
 | [**ogm-cube**](https://github.com/OpenGeomorph/ogm-cube) | Python library providing tools to build, write, read and validate geospatial datacubes. | Python| Author |
 | [**ogm-fetch**](https://github.com/OpenGeomorph/ogm-fetch) | Python library to search, select and download remote sensing data for a grid and build datacubes. | Python| Author |
-| [**atacama-r-course**](https://github.com/d-handy/atacama-r-course) | A self-paced course in statistics and data analysis with R that uses rainfall extremes in the Atacama Desert and their link to El Niño as its case study. | R | Author |
+---
+
+### 🎓 Teaching
+I currently teach the following courses at the University of Cologne. My course materials are designed as interactive, self-paced learning resources that are freely available for independent use.
+| Repository | Course | Topic | Level |
+|---|---|---|---|
+| — | Statistics and Data Analysis | Practical exercises with R | Bachelor |
+| [atacama-r-course](https://github.com/d-handy/atacama-r-course) | Methods of Data Collection and Data Analysis | Statistics and data analysis with R; extreme rainfall in the Atacama Desert and El Niño | Master |
 
 ### 🌍 **OpenGeomorph**
 
