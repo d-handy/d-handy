@@ -53,7 +53,7 @@ I founded [**OpenGeomorph**](https://github.com/OpenGeomorph) as a home for open
 
 ### 🧪 **Outside Research**
 
-[**lugaru**](https://github.com/d-handy/lugaru): I'm modernizing a 2005 C++ gamebase (migrating to C++20, refactoring legacy code, issue- and PR-driven workflow) to sharpen my C++ and software engineering skills.
+[**lugaru**](https://github.com/d-handy/lugaru): I'm modernizing a 2005 C++ gamecodebase (migrating to C++20, refactoring legacy code, issue- and PR-driven workflow) to sharpen my C++ and software engineering skills.
 
 ---
 
