@@ -17,13 +17,6 @@ Geoscientist at the University of Cologne, working at the intersection of geomor
 - **Spatial Statistics**: Geostatistical applications, pattern detection, and classification in Earth sciences.
 - **FAIR Research Data Infrastructures**: Designing smart, interoperable data workflows for geoscientific research.
 
-### 💻 **Languages & Tools**
-
-- **Main languages:** Python, R
-- **Project-specific languages:** Rust, C++
-- **Used as needed:** JavaScript and TypeScript in [CGDB](https://github.com/Cologne-Geomorphological-Software-Lab/CGDB)
-- **Core geospatial/data tools:** Python geospatial ecosystem, PyQGIS, PostGIS, SQL, Docker
-
 ---
 
 ### 🛠️ **Projects**
