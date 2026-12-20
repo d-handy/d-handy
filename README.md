@@ -27,7 +27,7 @@ Geoscientist at the University of Cologne, working at the intersection of geomor
 | [**PyLuminescence**](https://github.com/R-Lum) | Python port of the R package *Luminescence* for luminescence dating | Python | Lead developer | **Active development**|
 | [**SedStat**](https://github.com/d-handy/SedStat) | Grain-size statistics for laser granulometer and sieve/pipette data | Rust · Python | Author | **Active development** |
 | [**qgis-satellite-downloader**](https://github.com/d-handy/qgis-satellite-downloader) | QGIS plugin for downloading open remote sensing data | Python · PyQGIS | Author | [v0.5.0](https://github.com/d-handy/qgis-satellite-downloader/releases/tag/v0.5.0) |
-| **Terrain embeddings** *(in progress)* | Few-shot geomorphological mapping: a terrain representation learned from DEM, SAR and multispectral datacubes | Python · PyTorch | Author | **In progress** |
+| **Terrain embeddings** | Few-shot geomorphological mapping: a terrain representation learned from DEM, SAR and multispectral datacubes | Python · PyTorch | Author | **In progress** |
 | [**ogm-cube**](https://github.com/OpenGeomorph/ogm-cube) | Python library providing tools to build, write, read and validate geospatial datacubes. | Python | Author | [v0.3.0](https://github.com/OpenGeomorph/ogm-cube/releases/tag/v0.3.0) |
 | [**ogm-fetch**](https://github.com/OpenGeomorph/ogm-fetch) | Python library to search, select and download remote sensing data for a grid and build datacubes. | Python | Author | [v0.1.0](https://github.com/OpenGeomorph/ogm-fetch/releases/tag/v0.1.0) |
 ---
