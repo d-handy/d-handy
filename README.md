@@ -17,16 +17,12 @@ Geoscientist at the University of Cologne, working at the intersection of geomor
 - **Spatial Statistics**: Geostatistical applications, pattern detection, and classification in Earth sciences.
 - **FAIR Research Data Infrastructures**: Designing smart, interoperable data workflows for geoscientific research.
 
-### 📊 **GitHub Activity**
+### 💻 **Languages & Tools**
 
-<p align="center">
-  <a href="https://github.com/d-handy">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api?username=d-handy&amp;theme=dark_github&amp;show_icons=true&amp;include_all_commits=true&amp;rank_icon=github&amp;hide_border=true">
-      <img height="180" src="https://github-stats-extended.vercel.app/api?username=d-handy&amp;theme=light_github&amp;show_icons=true&amp;include_all_commits=true&amp;rank_icon=github&amp;hide_border=true" alt="Dennis' GitHub statistics">
-    </picture>
-  </a>
-</p>
+- **Main languages:** Python, R
+- **Project-specific languages:** Rust, C++
+- **Used as needed:** JavaScript and TypeScript in [CGDB](https://github.com/Cologne-Geomorphological-Software-Lab/CGDB)
+- **Core geospatial/data tools:** Python geospatial ecosystem, PyQGIS, PostGIS, SQL, Docker
 
 ---
 
@@ -39,7 +35,7 @@ Geoscientist at the University of Cologne, working at the intersection of geomor
 | [**SedStat**](https://github.com/d-handy/SedStat) | Grain-size statistics for laser granulometer and sieve/pipette data | Rust · Python | Author |
 | [**qgis-satellite-downloader**](https://github.com/d-handy/qgis-satellite-downloader) | QGIS plugin for downloading open remote sensing data | Python · PyQGIS | Author |
 | **Terrain embeddings** *(in progress)* | Few-shot geomorphological mapping: a terrain representation learned from DEM, SAR and multispectral datacubes | Python · PyTorch | Author |
-| [**ogm-cube**](https://github.com/OpenGeomorph/ogm-cube) | Python library providing tools to build, write, and validate geospatial datacubes. | Python| Author |
+| [**ogm-cube**](https://github.com/OpenGeomorph/ogm-cube) | Python library providing tools to build, write, read and validate geospatial datacubes. | Python| Author |
 | [**ogm-fetch**](https://github.com/OpenGeomorph/ogm-fetch) | Python library to search, select and download remote sensing data for a grid and build datacubes. | Python| Author |
 
 ### 🌍 **OpenGeomorph**
@@ -53,7 +49,7 @@ I founded [**OpenGeomorph**](https://github.com/OpenGeomorph) as a home for open
 
 ### 🧪 **Outside Research**
 
-[**lugaru**](https://github.com/d-handy/lugaru): I'm modernizing a 2005 C++ gamecodebase (migrating to C++20, refactoring legacy code, issue- and PR-driven workflow) to sharpen my C++ and software engineering skills.
+[**lugaru**](https://github.com/d-handy/lugaru): I'm modernizing a 2005 C++ game codebase (migrating to C++20, refactoring legacy code, issue- and PR-driven workflow) to sharpen my C++ and software engineering skills.
 
 ---
 
