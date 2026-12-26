@@ -55,7 +55,7 @@ Separately from my research software, I use hobby projects to explore technologi
 | Project | Purpose | Stack |
 |---|---|---|
 | [**Lugaru Remaster**](https://github.com/d-handy/lugaru) | Modernizing a 2005 C++ game codebase with a step-by-step, PR-driven workflow | Modern C++ · Legacy-code refactoring · Tests & CI · Modern OpenGL · C++/Python interoperability |
-| [**sendeschluss**](https://github.com/d-handy/sendeschluss) | Building a retro real-time strategy game set in Germany in 1999 | Rust · Bevy · Game-state architecture · Deterministic simulation · ECS/game systems |
+| [**sendeschluss**](https://github.com/d-handy/sendeschluss) | Building a retro real-time strategy game set in Germany in 1990 | Rust · Bevy · Game-state architecture · Deterministic simulation · ECS/game systems |
 
 ---
 
