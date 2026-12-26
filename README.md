@@ -34,10 +34,10 @@ Geoscientist at the University of Cologne, working at the intersection of geomor
 
 ### 🎓 Teaching
 I currently teach the following courses at the University of Cologne. My course materials are designed as interactive, self-paced learning resources that are freely available for independent use.
-| Repository | Course | Topic | Level |
-|---|---|---|---|
-| — | Statistics and Data Analysis | Practical exercises with R | Bachelor |
-| [atacama-r-course](https://github.com/d-handy/atacama-r-course) | Methods of Data Collection and Data Analysis | Statistics and data analysis with R; extreme rainfall in the Atacama Desert and El Niño | Master |
+| Repository | Course | Topic | Level | Stack |
+|---|---|---|---|---|
+| — | Statistics and Data Analysis | Practical exercises with R | Bachelor | R |
+| [atacama-r-course](https://github.com/d-handy/atacama-r-course) | Methods of Data Collection and Data Analysis | Statistics and data analysis with R; extreme rainfall in the Atacama Desert and El Niño | Master | R |
 
 ### 🌍 **OpenGeomorph**
 
@@ -52,7 +52,7 @@ I founded [**OpenGeomorph**](https://github.com/OpenGeomorph) as a home for open
 
 Separately from my research software, I use hobby projects to explore technologies and engineering practices in a low-pressure setting.
 
-| Project | Purpose | What I'm learning |
+| Project | Purpose | Stack |
 |---|---|---|
 | [**Lugaru Remaster**](https://github.com/d-handy/lugaru) | Modernizing a 2005 C++ game codebase with a step-by-step, PR-driven workflow | Modern C++ · Legacy-code refactoring · Tests & CI · Modern OpenGL · C++/Python interoperability |
 | [**sendeschluss**](https://github.com/d-handy/sendeschluss) | Building a retro real-time strategy game set in Germany in 1999 | Rust · Bevy · Game-state architecture · Deterministic simulation · ECS/game systems |
