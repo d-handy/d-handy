@@ -50,7 +50,12 @@ I founded [**OpenGeomorph**](https://github.com/OpenGeomorph) as a home for open
 
 ### 🧪 **Outside Research**
 
-[**lugaru**](https://github.com/d-handy/lugaru): I'm modernizing a 2005 C++ game codebase (migrating to C++20, refactoring legacy code, issue- and PR-driven workflow) to sharpen my C++ and software engineering skills.
+Separately from my research software, I use hobby projects to explore technologies and engineering practices in a low-pressure setting.
+
+| Project | Purpose | What I'm learning |
+|---|---|---|
+| [**Lugaru Remaster**](https://github.com/d-handy/lugaru) | Modernizing a 2005 C++ game codebase with a step-by-step, PR-driven workflow | Modern C++ · Legacy-code refactoring · Tests & CI · Modern OpenGL · C++/Python interoperability |
+| [**sendeschluss**](https://github.com/d-handy/sendeschluss) | Building a retro real-time strategy game set in Germany in 1999 | Rust · Bevy · Game-state architecture · Deterministic simulation · ECS/game systems |
 
 ---
 
